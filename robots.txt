@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-kh3oyi.compagnons-toitures.fr/sitemap.xml
